@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <main className="page">
       <header className="header">
-        <h1>Split It</h1>
+        <h1>Split It V2</h1>
         <p className="lead">Who had what? Work out what everyone owes in seconds.</p>
       </header>
 
