@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: split-it
+    container_name: split-it
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
